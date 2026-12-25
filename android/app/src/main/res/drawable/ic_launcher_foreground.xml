@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 見開きの漫画ページを表すアイコン -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#2E2A24"
+        android:pathData="M20,26 L52,20 L52,84 L20,90 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,31 L48,26 L48,79 L24,84 Z" />
+    <path
+        android:fillColor="#2E2A24"
+        android:pathData="M88,26 L56,20 L56,84 L88,90 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,31 L60,26 L60,79 L84,84 Z" />
+    <path
+        android:fillColor="#A44A3F"
+        android:pathData="M28,38 L44,35 L44,52 L28,55 Z" />
+    <path
+        android:fillColor="#2E2A24"
+        android:pathData="M64,35 L80,38 L80,55 L64,52 Z" />
+    <path
+        android:fillColor="#2E2A24"
+        android:pathData="M28,60 L44,57 L44,74 L28,77 Z" />
+    <path
+        android:fillColor="#A44A3F"
+        android:pathData="M64,57 L80,60 L80,77 L64,74 Z" />
+</vector>
